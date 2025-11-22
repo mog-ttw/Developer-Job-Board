@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Job Board - Find Your Next Opportunity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div>
+                    <h1> Developer Job Board</h1>
+                    <p class="subtitle">Find your next developer opportunity</p>
+                </div>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search jobs by title, company, or keywords...">
+                    <button id="searchBtn" class="btn btn-primary">Search</button>
+                </div>
+                
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="locationFilter">Location (City, State, or Country):</label>
+                        <input type="text" id="locationFilter" list="locationOptions" placeholder="e.g., Lagos, Canada, Remote">
+                        <datalist id="locationOptions"></datalist>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="jobTypeFilter">Job Type:</label>
+                        <select id="jobTypeFilter">
+                            <option value="">All Types</option>
+                            <option value="FULLTIME">Full Time</option>
+                            <option value="PARTTIME">Part Time</option>
+                            <option value="CONTRACTOR">Contract</option>
+                            <option value="INTERN">Internship</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="salaryFilter">Min Salary:</label>
+                        <input type="number" id="salaryFilter" placeholder="e.g., 50000" min="0">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="sortBy">Sort By:</label>
+                        <select id="sortBy">
+                            <option value="relevance">Relevance</option>
+                            <option value="date">Date Posted</option>
+                            <option value="salary-desc">Salary (High to Low)</option>
+                            <option value="salary-asc">Salary (Low to High)</option>
+                        </select>
+                    </div>
+                    
+                    <button id="clearFilters" class="btn btn-secondary">Clear Filters</button>
+                </div>
+            </div>
+        </section>
+
+
+        <div id="loadingIndicator" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading jobs...</p>
+        </div>
+
+
+        <div id="errorMessage" class="error-message hidden"></div>
+
+
+        <section class="results-section">
+            <div id="resultsHeader" class="results-header hidden">
+                <h2 id="resultsCount">0 jobs found</h2>
+            </div>
+            
+            <div id="jobList" class="job-list">
+                <div class="welcome-message">
+                    <h2>Welcome to Developer Job Board</h2>
+                    <p>Start by searching for jobs using the search bar above. You can filter by location, job type, and salary range.</p>
+                    <p>Try searching for: "software engineer", "web developer", "data scientist", or any other developer role!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Powered by <a href="https://rapidapi.com/letscrape-6bRBa3QguO5/api/jsearch" target="_blank">JSearch API</a></p>
+            <p>&copy; 2025 Developer Job Board. Built for educational purposes and probably some way to bless my momo account.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+config.js
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+*.log
+npm-debug.log*
+
+.env
+.env.local
+
