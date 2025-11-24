@@ -4,7 +4,9 @@ Job search app for developers. Search, filter, and sort job listings from multip
 
 ## 📹 Demo Video
 
-**Watch the demo:** [https://youtu.be/xH5Ealo4j-8](https://youtu.be/xH5Ealo4j-8)
+[![Demo Video](https://img.youtube.com/vi/xH5Ealo4j-8/maxresdefault.jpg)](https://youtu.be/xH5Ealo4j-8)
+
+**Click the image above to watch the demo video**
 
 ## Features
 
