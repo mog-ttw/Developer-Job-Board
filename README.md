@@ -2,7 +2,9 @@
 
 Job search app for developers. Search, filter, and sort job listings from multiple sources.
 
-Unlisted link: https://youtu.be/xH5Ealo4j-8
+## 📹 Demo Video
+
+**Watch the demo:** [https://youtu.be/xH5Ealo4j-8](https://youtu.be/xH5Ealo4j-8)
 
 ## Features
 
@@ -12,7 +14,7 @@ Unlisted link: https://youtu.be/xH5Ealo4j-8
 - Light/dark theme toggle
 - Responsive design
 
-## How It Works
+## 🚀 How It Works
 
 This is a job search website for developers. When you open it, you see a search box and some filters.
 
