@@ -2,6 +2,8 @@
 
 Job search app for developers. Search, filter, and sort job listings from multiple sources.
 
+Unlisted link: https://youtu.be/xH5Ealo4j-8
+
 ## Features
 
 - Search jobs by title, company, or keywords
@@ -9,6 +11,22 @@ Job search app for developers. Search, filter, and sort job listings from multip
 - Sort by relevance, date, or salary
 - Light/dark theme toggle
 - Responsive design
+
+## How It Works
+
+This is a job search website for developers. When you open it, you see a search box and some filters.
+
+You type what you're looking for—like "software engineer" or "web developer"—and click Search. The website sends your search to a job database called JSearch, which has listings from sites like LinkedIn and Indeed.
+
+The website shows you matching jobs. Each job card shows the title, company name, where it's located, whether it's full-time or part-time, the salary if available, and when it was posted. You can click "Apply Now" to go to the original job posting.
+
+You can also filter results. You can search by location—like "Lagos" or "Remote"—choose a job type like Full Time or Contract, set a minimum salary, and sort by date or salary.
+
+There's a dark mode button in the top right to switch between light and dark themes. Your preference is saved, so it remembers your choice next time.
+
+To use it, you need an API key from RapidAPI—think of it as a password that lets the website talk to the job database. You put that key in a file called config.js, and then the website can fetch jobs for you.
+
+That's it. It's a simple tool that helps developers find job opportunities in one place.
 
 ## Technology Stack
 
