@@ -1,3 +1,3 @@
 const config = {
-    apiKey: 'YOUR_API_KEY_HERE'
+    apiKey: 'f75931fe06mshd275739a94be632p13d437jsnc33af14fcff9'
 };
